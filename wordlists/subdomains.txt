@@ -1,0 +1,14 @@
+# Small starter list. Add entries only when needed.
+www
+mail
+webmail
+ftp
+api
+dev
+staging
+blog
+shop
+portal
+vpn
+admin
+test

@@ -1,0 +1,12 @@
+{
+  "tool": "NetRecon",
+  "version": "1.0.0",
+  "note": "Illustrative schema only; not collected from a real target.",
+  "summary": {
+    "ports_checked": 3,
+    "open": 1,
+    "closed": 2,
+    "timeout": 0,
+    "errors": 0
+  }
+}
